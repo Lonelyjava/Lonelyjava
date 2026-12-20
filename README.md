@@ -1,16 +1,76 @@
-💻 Java Full Stack Developer | 7+ Years of Experience  
-🚀 Skilled in Java, Spring Boot, Microservices, Angular, REST APIs, Kafka & AWS  
-🛠️ Passionate about building scalable, secure, and high-performance applications  
-🌱 Exploring AI, Cloud Computing & System Design  
-🌍 Open to Remote Opportunities & Open-Source Collaboration
+# Hi there, I'm Kundan Kumar 👋
 
+### I'm a Java Developer | Backend Engineer | Microservices Enthusiast 🚀
 
-Java Full Stack Developer | 7+ YOE | Java, Spring Boot, Microservices, Angular, AWS | Building scalable applications 🚀
+I'm a passionate Software Engineer with **7 years of experience** in designing, developing, and maintaining scalable Java applications.
 
-About https://lonelyjavacoder.vercel.app/
+- 🔭 I'm currently working on improving my expertise in **Java, Spring Boot & Microservices**.
+- 🌱 I'm continuously learning **AI, Cloud Technologies and System Design**.
+- 👯 I'm looking to collaborate on **Java, Spring Boot and Open Source projects**.
+- 💬 Ask me about **Core Java, Java 8/17, Spring Boot, REST APIs, Hibernate and Microservices**.
+- ⚡ Experienced in developing REST APIs, database integration, production support, debugging and application deployment.
+- 🎯 My goal is to build scalable, reliable and high-performance applications.
 
+---
 
-Check : https://myportfolio-ten-bay-63.vercel.app/
+### 🌐 Connect with me
 
+<p>
+  <a href="YOUR_LINKEDIN_URL">LinkedIn</a> |
+  <a href="YOUR_GITHUB_URL">GitHub</a> |
+  <a href="mailto:YOUR_EMAIL">Email</a>
+</p>
 
-My Website : https://kundankumar-alpha.vercel.app/
+---
+
+### 💻 Languages and Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,hibernate,mysql,postgres,angular,html,css,js,bootstrap,git,github,maven,docker,aws,vscode,idea" />
+</p>
+
+**Backend:** Java, Core Java, Java 8, Java 17, Spring Boot, Spring MVC, Spring Data JPA, Hibernate, REST APIs, Microservices
+
+**Database:** MySQL, PostgreSQL, SQL, JDBC
+
+**Frontend:** HTML5, CSS3, JavaScript, Bootstrap, Angular
+
+**Tools:** Git, GitHub, Maven, IntelliJ IDEA, Postman, Docker
+
+---
+
+### 🚀 What I Do
+
+- Build RESTful APIs using Java and Spring Boot.
+- Design and develop Microservices-based applications.
+- Implement database operations using Hibernate and JPA.
+- Troubleshoot production issues and improve application performance.
+- Perform unit testing, integration testing and deployment.
+- Work with Agile/Scrum development methodologies.
+
+---
+
+### 📊 GitHub Stats
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight" />
+</p>
+
+---
+
+### 🏆 My 2026 Goals
+
+- 🚀 Master Advanced Java and Spring Boot.
+- ☁️ Learn Cloud Technologies and AWS.
+- 🤖 Explore Artificial Intelligence and AI-powered applications.
+- 💻 Contribute to Open Source projects.
+- 📚 Share Java knowledge and coding tutorials.
+
+---
+
+### ⚡ Fun Fact
+
+I love coding, learning new technologies, solving real-world problems and building applications that make a difference!
+
+**"Keep Learning, Keep Building, Keep Growing!"** 🚀
