@@ -62,7 +62,7 @@ I'm a passionate Software Engineer with **7+ years of experience** in designing,
 
 ---
 
-### 🏆 My 2027 Goals
+### 🏆 My 2026 Goals
 
 - 🚀 Master Advanced Java and Spring Boot.
 - ☁️ Learn Cloud Technologies and AWS.
