@@ -16,12 +16,12 @@ I'm a passionate Software Engineer with **7+ years of experience** in designing,
 ### 🌐 Connect with me
 
 <p>
-  <a href="https://www.linkedin.com/in/kundan-kumar-690240120/">LinkedIn</a> |
-  <a href="https://github.com/kundan8950">GitHub</a> |
-  <a href="mailto:kumarkundan784@gmail.com">Email</a>
-  <a href="https://kundankumar-alpha.vercel.app/">My Website</a>
-  <a href="https://myportfolio-ten-bay-63.vercel.app/">Portfolio</a>
-  <a href="https://lonelyjavacoder.vercel.app/">LonelyJavaCoder</a>
+  <a href="https://www.linkedin.com/in/kundan-kumar-690240120/">LinkedIn</a>  |  
+  <a href="https://github.com/kundan8950">GitHub</a>  |  
+  <a href="mailto:kumarkundan784@gmail.com">Email</a>  |   
+  <a href="https://kundankumar-alpha.vercel.app/">My Website</a>  |  
+  <a href="https://myportfolio-ten-bay-63.vercel.app/">Portfolio</a>  |  
+  <a href="https://lonelyjavacoder.vercel.app/">LonelyJavaCoder</a>  |  
 </p>
 
 ---
