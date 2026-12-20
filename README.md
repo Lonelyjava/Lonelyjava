@@ -2,7 +2,7 @@
 
 ### I'm a Java Developer | Backend Engineer | Microservices Enthusiast 🚀
 
-I'm a passionate Software Engineer with **7 years of experience** in designing, developing, and maintaining scalable Java applications.
+I'm a passionate Software Engineer with **7+ years of experience** in designing, developing, and maintaining scalable Java applications.
 
 - 🔭 I'm currently working on improving my expertise in **Java, Spring Boot & Microservices**.
 - 🌱 I'm continuously learning **AI, Cloud Technologies and System Design**.
@@ -29,13 +29,13 @@ I'm a passionate Software Engineer with **7 years of experience** in designing, 
   <img src="https://skillicons.dev/icons?i=java,spring,hibernate,mysql,postgres,angular,html,css,js,bootstrap,git,github,maven,docker,aws,vscode,idea" />
 </p>
 
-**Backend:** Java, Core Java, Java 8, Java 17, Spring Boot, Spring MVC, Spring Data JPA, Hibernate, REST APIs, Microservices
+**Backend:** Java, Core Java, Java 8, Java 17, Java 21, Java 25, Spring Boot, Spring MVC, Spring Security, Spring Auth, JWT authentication, Spring Data JPA, Hibernate, REST APIs, Microservices
 
-**Database:** MySQL, PostgreSQL, SQL, JDBC
+**Database:** MySQL, PostgreSQL, Oracle, SQL, JDBC, Cassandra
 
-**Frontend:** HTML5, CSS3, JavaScript, Bootstrap, Angular
+**Frontend:** HTML5, CSS3, JavaScript, Jquery, Bootstrap, Angular, JSP, Thymeleaf 
 
-**Tools:** Git, GitHub, Maven, IntelliJ IDEA, Postman, Docker
+**Tools:** Git, GitHub, Maven, Gradle, STS, Eclipse, IntelliJ IDEA, Postman, SOAP UI, Docker, Kubernetes, AWS  
 
 ---
 
@@ -59,7 +59,7 @@ I'm a passionate Software Engineer with **7 years of experience** in designing, 
 
 ---
 
-### 🏆 My 2026 Goals
+### 🏆 My 2027 Goals
 
 - 🚀 Master Advanced Java and Spring Boot.
 - ☁️ Learn Cloud Technologies and AWS.
